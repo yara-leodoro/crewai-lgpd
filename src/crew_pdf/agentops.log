@@ -1,0 +1,3 @@
+2025-09-04 10:59:38,249 - INFO - Session Replay for default trace: https://app.agentops.ai/sessions?trace_id=e40f3649321f19a73c2ba4f850862701
+2025-09-04 10:59:38,640 - INFO - Session Replay for default.session trace: https://app.agentops.ai/sessions?trace_id=e40f3649321f19a73c2ba4f850862701
+2025-09-04 10:59:39,241 - WARNING - Cannot update config: tracer not initialized
